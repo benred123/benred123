@@ -1,45 +1,23 @@
+# Ben Redfearn
 
-# Hey, I'm Ben 👋
+**Cybersecurity career transition | Linux & networking | Security testing**
 
-### Aspiring Cybersecurity Analyst | Ethical Hacking | Digital Forensics
+UK-based degree-qualified Quantity Surveyor moving into cybersecurity. I bring professional experience in evidence-based investigation, risk assessment, technical reporting and stakeholder communication, alongside hands-on technical learning.
 
-I'm a UK-based professional transitioning into cybersecurity.
+## Practical experience
+- Linux command line, permissions and system enumeration
+- Nmap, curl and Gobuster for authorised lab enumeration
+- Burp Suite Repeater and SQL injection exercises
+- Guided web upload validation and Linux privilege escalation labs
+- Ubuntu, Docker, WireGuard, Tailscale, UFW and HTTPS reverse proxies in a personal homelab
 
-I'm passionate about understanding how systems work, investigating security weaknesses, and learning how to protect networks and applications.
+## Portfolio
+- [Cybersecurity learning repository](https://github.com/benred123/cybersecurity-learning)
+- [Linux infrastructure homelab](https://github.com/benred123/cybersecurity-learning/blob/main/projects/2026-11-homelab-infrastructure.md)
+- [PortSwigger SQL injection labs](https://github.com/benred123/cybersecurity-learning/blob/main/projects/2026-11-11-portswigger-sql-injection-labs.md)
+- [TryHackMe RootMe — guided lab](https://github.com/benred123/cybersecurity-learning/blob/main/projects/2026-11-11-tryhackme-rootme.md)
 
-## 🔐 What I'm Learning
+## Open to opportunities
+Seeking junior cybersecurity analyst, SOC analyst and trainee penetration testing roles in the UK. Continuing to develop defensive security, networking and ethical hacking skills.
 
-- Linux and command-line fundamentals
-- Networking and security fundamentals
-- Ethical hacking and penetration testing
-- Web application security
-- Digital forensics and incident response
-
-## 🛠️ My Learning Environment
-
-- TryHackMe — practical cybersecurity labs
-- pwn.college — Linux fundamentals
-- Flipper Zero — hardware security exploration
-- GitHub — project documentation and version control
-
-## 📂 My Projects
-
-I'm building a collection of cybersecurity projects, lab write-ups, and technical investigations.
-
-Projects will be published here as I complete and document them.
-
-## 🎯 My Career Goal
-
-I'm working towards my first professional cybersecurity role, particularly in security operations, threat investigation, or penetration testing.
-
-## 📫 Connect
-
-- Portfolio: Coming soon
-- LinkedIn: Coming soon
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+All security testing is performed in owned or explicitly authorised environments.
